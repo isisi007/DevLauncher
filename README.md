@@ -1,5 +1,13 @@
 # DevLauncher
 
+[English](README.en.md)
+
+[Windows x64 版をダウンロード](https://github.com/isisi007/DevLauncher/releases/latest)
+
+ZIPをすべて展開し、書き込み可能なフォルダーで DevLauncher.exe を開きます。Python は不要です。EXE は未署名です。更新前に DB をバックアップし、EXE と同じ場所の data フォルダーを残してください。
+
+![架空のプロジェクトを使った操作画面](demo.png)
+
 Windows 11 用のプロジェクト管理ツールです。Python 3.11 以上と Tkinter を使用します。追加パッケージは不要です。
 
 ## 使い方

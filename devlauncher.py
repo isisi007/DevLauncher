@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """DevLauncher - Windows用プロジェクト管理ツール"""
 import os
+import sys
 import shutil
 import sqlite3
 import subprocess
@@ -12,7 +13,7 @@ from datetime import datetime
 from pathlib import Path
 
 APP_NAME = "DevLauncher"
-APP_DIR = Path(__file__).resolve().parent
+APP_DIR = Path(sys.executable if getattr(sys, "frozen", False) else __file__).resolve().parent
 DATA_DIR = APP_DIR / "data"
 DB_PATH = DATA_DIR / "devlauncher.db"
 
