@@ -2,6 +2,10 @@
 
 [日本語](README.md)
 
+[![Download for Windows (.exe)](https://img.shields.io/badge/Windows_x64-Download_.exe-0969DA?style=for-the-badge)](https://github.com/isisi007/DevLauncher/releases/download/v1.0.0/DevLauncher.exe)
+
+Double-click DevLauncher.exe to start. No Python installation is required. Save it in a writable folder. Keep the adjacent data folder when updating. The executable is unsigned.
+
 A Windows 11 desktop launcher with a Japanese interface. Search projects by name, path, description or tag. Pin favorites, track progress and check the current Git branch.
 
 ![DevLauncher with fictional projects](demo.png)
