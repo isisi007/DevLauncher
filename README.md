@@ -2,11 +2,13 @@
 
 [English](README.en.md)
 
-[![Windows 版をダウンロード (.exe)](https://img.shields.io/badge/Windows_x64-Download_.exe-0969DA?style=for-the-badge)](https://github.com/isisi007/DevLauncher/releases/download/v1.0.0/DevLauncher.exe)
+[![Windows 版をダウンロード (.exe)](https://img.shields.io/badge/Windows_x64-Download_.exe-0969DA?style=for-the-badge)](https://github.com/isisi007/DevLauncher/releases/latest/download/DevLauncher.exe)
+
+[SHA-256 を確認](https://github.com/isisi007/DevLauncher/releases/latest/download/SHA256SUMS.txt)
 
 DevLauncher.exe をダブルクリックして起動します。Python は不要です。書き込み可能なフォルダーに保存してください。更新時は同じ場所の data フォルダーを残してください。 EXE は未署名です。
 
-[ZIP 版はこちら](https://github.com/isisi007/DevLauncher/releases/download/v1.0.0/DevLauncher-v1.0.0-win-x64.zip)
+[ZIP 版はこちら](https://github.com/isisi007/DevLauncher/releases/latest)
 
 ZIPをすべて展開し、書き込み可能なフォルダーで DevLauncher.exe を開きます。Python は不要です。EXE は未署名です。更新前に DB をバックアップし、EXE と同じ場所の data フォルダーを残してください。
 
